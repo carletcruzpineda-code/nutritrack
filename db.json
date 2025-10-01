@@ -1,0 +1,262 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "name": "Carlos Pérez",
+      "edad": 28,
+      "email": "carlos@nutri.com",
+      "password": "123456",
+      "peso": 72,
+      "altura": 175,
+      "genero": "Hombre",
+      "condiciones": [
+        "Hipertensión"
+      ],
+      "alergias": [
+        "Gluten"
+      ],
+      "tipoUsuario": "Admin"
+    },
+    {
+      "id": "2",
+      "name": "María López",
+      "edad": 34,
+      "email": "maria@nutri.com",
+      "password": "654321",
+      "peso": 60,
+      "altura": 162,
+      "genero": "Mujer",
+      "condiciones": [
+        "Diabetes"
+      ],
+      "alergias": [
+        "Lactosa"
+      ],
+      "tipoUsuario": "Normal"
+    },
+    {
+      "id": "3",
+      "name": "Javier García",
+      "edad": 40,
+      "email": "javier@nutri.com",
+      "password": "nutri2024",
+      "peso": 80,
+      "altura": 178,
+      "genero": "Hombre",
+      "condiciones": [
+        "Hipotiroidismo"
+      ],
+      "alergias": [
+        "Nueces",
+        "Mariscos"
+      ],
+      "tipoUsuario": "Normal"
+    },
+    {
+      "id": "4",
+      "name": "Lucía Fernández",
+      "edad": 25,
+      "email": "lucia@nutri.com",
+      "password": "healthy123",
+      "peso": 55,
+      "altura": 160,
+      "genero": "Mujer",
+      "condiciones": [],
+      "alergias": [],
+      "tipoUsuario": "Normal"
+    },
+    {
+      "id": "5",
+      "name": "Andrés Torres",
+      "edad": 31,
+      "email": "andres@nutri.com",
+      "password": "planfit",
+      "peso": 68,
+      "altura": 172,
+      "genero": "Hombre",
+      "condiciones": [
+        "Celiaquía"
+      ],
+      "alergias": [
+        "Gluten"
+      ],
+      "tipoUsuario": "Normal"
+    }
+  ],
+  "foods": [
+    {
+      "id": "9649",
+      "name": "Pechuga de pollo a la plancha",
+      "calories": 165,
+      "protein": 31,
+      "carbs": 0,
+      "fat": 3.6
+    },
+    {
+      "id": "da65",
+      "name": "Arroz blanco cocido",
+      "calories": 130,
+      "protein": 2.4,
+      "carbs": 28,
+      "fat": 0.3
+    },
+    {
+      "id": "3317",
+      "name": "Lentejas cocidas",
+      "calories": 116,
+      "protein": 9,
+      "carbs": 20,
+      "fat": 0.4
+    },
+    {
+      "id": "44c4",
+      "name": "Carne de res magra (filete)",
+      "calories": 217,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 12
+    },
+    {
+      "id": "00b4",
+      "name": "Salmón al horno",
+      "calories": 208,
+      "protein": 20,
+      "carbs": 0,
+      "fat": 13
+    },
+    {
+      "id": "b5a6",
+      "name": "Huevo",
+      "calories": 143,
+      "protein": 48,
+      "carbs": 1,
+      "fat": 9.5
+    },
+    {
+      "id": "cb05",
+      "name": "Brócoli al vapor",
+      "calories": 35,
+      "protein": 2.8,
+      "carbs": 7,
+      "fat": 0.4
+    },
+    {
+      "id": "1995",
+      "name": "Banana",
+      "calories": 89,
+      "protein": 1.1,
+      "carbs": 23,
+      "fat": 0.3
+    },
+    {
+      "id": "b29a",
+      "name": "Avena integral cruda",
+      "calories": 389,
+      "protein": 1.1,
+      "carbs": 23,
+      "fat": 0.3
+    },
+    {
+      "id": "4e4c",
+      "name": "Avena integral cruda",
+      "calories": 389,
+      "protein": 16.9,
+      "carbs": 66,
+      "fat": 6.9
+    },
+    {
+      "id": "5cf5",
+      "name": "Yogur natural sin grasa",
+      "calories": 59,
+      "protein": 10,
+      "carbs": 3.6,
+      "fat": 0.4
+    },
+    {
+      "id": "fb82",
+      "name": "Manzana",
+      "calories": 52,
+      "protein": 0.3,
+      "carbs": 14,
+      "fat": 0.2
+    },
+    {
+      "id": "22b6",
+      "name": "Pechuga de pavo sin piel",
+      "calories": 135,
+      "protein": 29,
+      "carbs": 0,
+      "fat": 1
+    },
+    {
+      "id": "5341",
+      "name": "Quinoa cocida",
+      "calories": 120,
+      "protein": 4.4,
+      "carbs": 21.3,
+      "fat": 1.9
+    },
+    {
+      "id": "2c0f",
+      "name": "Papa Hervida",
+      "calories": 77,
+      "protein": 2,
+      "carbs": 17,
+      "fat": 0.1
+    },
+    {
+      "id": "3f10",
+      "name": "Tofu firme",
+      "calories": 76,
+      "protein": 8,
+      "carbs": 1.9,
+      "fat": 4.8
+    },
+    {
+      "id": "94e2",
+      "name": "Atún en agua (lata)",
+      "calories": 116,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 1
+    },
+    {
+      "id": "89f3",
+      "name": "Pan integral (1 rebanada, 30g)",
+      "calories": 69,
+      "protein": 3.6,
+      "carbs": 12,
+      "fat": 1
+    }
+  ],
+  "consumidos": [
+    {
+      "id": "9b28",
+      "userId": "4",
+      "foodId": "2c0f",
+      "food": {
+        "id": "2c0f",
+        "name": "Papa Hervida",
+        "calories": 77,
+        "protein": 3,
+        "carbs": 17,
+        "fat": 0.1
+      },
+      "date": "2025-10-01T17:56:33.912Z"
+    },
+    {
+      "id": "e570",
+      "userId": "4",
+      "foodId": "5cf5",
+      "food": {
+        "id": "5cf5",
+        "name": "Yogur natural sin grasa",
+        "calories": 59,
+        "protein": 10,
+        "carbs": 3.6,
+        "fat": 0.4
+      },
+      "date": "2025-10-01T20:01:50.121Z"
+    }
+  ]
+}

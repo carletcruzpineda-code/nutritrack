@@ -1,0 +1,82 @@
+body {
+  font-family: "Poppins", "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg, #f9fafb 0%, #eef9f3 100%);
+  margin: 0;
+  padding: 0;
+  color: #2c3e50;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  color: #1b4332;
+  letter-spacing: -0.5px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #d4f8d4, #f9fafb);
+  padding: 4rem 2rem;
+  text-align: center;
+  border-radius: 1rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.btn-main {
+  background-color: #28a745;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-main:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
+}
+
+.card {
+  border-radius: 1rem;
+  border: none;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, border 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border: 1px solid #28a745;
+}
+
+.card-body {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+footer {
+  font-size: 0.9rem;
+  padding: 1.5rem 0;
+  color: #fff;
+  background-color: #1b4332;
+  text-align: center;
+}
+
+footer a {
+  color: #d4f8d4;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
